@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ViralLab · Privacy Policy</title><link rel="stylesheet" href="style.css"></head>
+<body><main>
+<nav><a href="index.html">ViralLab</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav>
+<h1>Privacy Policy</h1>
+<p class="meta">Effective 30 November 2026</p>
+
+<p>ViralLab is a Windows desktop app that runs on your own computer. This policy explains what ViralLab does with your information, in particular the information it reads from TikTok when you connect your account.</p>
+
+<h2>The short version</h2>
+<ul>
+<li>Everything ViralLab stores stays on your computer. The developer runs no server and receives none of your data.</li>
+<li>Connecting TikTok is optional and read-only. ViralLab never posts, uploads, comments, likes or changes anything on your TikTok account.</li>
+<li>Your TikTok sign-in tokens are kept in Windows Credential Manager, not in ViralLab's files.</li>
+<li>ViralLab does not sell, share or rent your data, and it shows no ads and uses no trackers.</li>
+</ul>
+
+<h2>What ViralLab reads from TikTok</h2>
+<p>ViralLab reads nothing from TikTok until you click Connect and approve access on TikTok's own sign-in page. It then requests these read-only permissions:</p>
+<div class="table-wrap"><table>
+<tr><th>Permission</th><th>What ViralLab reads</th><th>Why</th></tr>
+<tr><td><code>user.info.basic</code></td><td>Your account ID (open_id, union_id), display name and profile picture link</td><td>To show which account is connected</td></tr>
+<tr><td><code>user.info.stats</code></td><td>Your follower, following, total like and video counts</td><td>To show how your account grows over time</td></tr>
+<tr><td><code>video.list</code></td><td>Your own videos: ID, title, creation time, share link, length, and view, like, comment and share counts</td><td>To match your posted videos to the projects you made in ViralLab and show how each one performed</td></tr>
+</table></div>
+<p>ViralLab does not request any permission to post or publish content. It does not read your messages, your comments, who your followers are, other people's videos, or your contacts.</p>
+
+<h2>How sign-in works</h2>
+<p>ViralLab uses TikTok Login Kit for desktop with PKCE. You sign in on TikTok's website, never inside ViralLab, so ViralLab never sees your TikTok password. TikTok sends an authorization code back to ViralLab on your own computer at a <code>127.0.0.1</code> address, and ViralLab exchanges it for access and refresh tokens. The tokens are stored only in Windows Credential Manager under your Windows account and are removed from ViralLab's logs.</p>
+
+<h2>Where your data is stored</h2>
+<p>The TikTok information listed above is stored in a local database in your Windows user folder (<code>%LOCALAPPDATA%\ViralLab</code>), together with your video projects and any statistics you import yourself. ViralLab refreshes the statistics when you click Sync, or on a schedule you choose. The schedule is off by default.</p>
+<p>ViralLab can optionally let a phone you have paired on your own home network view the app. That connection stays on your local network, and a paired phone cannot connect or disconnect your TikTok account.</p>
+
+<h2>Sharing</h2>
+<p>ViralLab does not send your TikTok data to the developer or to any third party. It contacts TikTok's servers only to sign you in, refresh its access and read the data described above. If you set up an optional AI writing or voice provider to help make videos, that provider receives only the story text you choose to turn into a video, never your TikTok data.</p>
+
+<h2>Disconnecting and deleting your data</h2>
+<ul>
+<li><strong>Disconnect:</strong> in ViralLab, open Settings → TikTok and click Disconnect. ViralLab asks TikTok to revoke its access and deletes the tokens from Windows Credential Manager. You can also remove ViralLab's access at any time in the TikTok app's privacy and security settings, under the list of apps with access to your account.</li>
+<li><strong>Delete the data:</strong> statistics ViralLab has already downloaded stay in your local database after you disconnect, so you keep your history. To delete all of it, uninstall ViralLab and delete the folder <code>%LOCALAPPDATA%\ViralLab</code>. The developer holds no copy, so nothing else needs to be deleted.</li>
+</ul>
+
+<h2>Children</h2>
+<p>ViralLab is not intended for anyone under the minimum age TikTok requires to hold an account.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the new version will be posted on this page with a new effective date.</p>
+
+<h2>Contact</h2>
+<p>For questions about this policy or your data, open an issue at <a href="https://github.com/xZexalx/virallab-legal/issues">github.com/xZexalx/virallab-legal/issues</a>.</p>
+</main></body></html>
